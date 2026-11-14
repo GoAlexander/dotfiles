@@ -1,0 +1,25 @@
+{
+    "redhat.telemetry.enabled": false,
+    "remote.SSH.connectTimeout": 1800,
+    "chat.commandCenter.enabled": false,
+    "workbench.activityBar.location": "top",
+    "python.analysis.typeCheckingMode": "standard",
+    "security.workspace.trust.untrustedFiles": "open",
+    "remote.autoForwardPortsSource": "hybrid",
+    "terminal.integrated.commandsToSkipShell": [
+        "kilo-code.new.agentManagerOpen",
+        "kilo-code.new.agentManager.showTerminal"
+    ],
+    "kilo-code.debug": false,
+    "kilo-code.allowedCommands": [
+        "git log",
+        "git diff",
+        "git show",
+        "git status"
+    ],
+    "kilo-code.deniedCommands": [],
+    "workbench.colorTheme": "Dark+",
+    "markdown.marp.browser": "chrome",
+    "markdown.marp.exportAutoOpen": false,
+    "python.terminal.useEnvFile": true
+}
