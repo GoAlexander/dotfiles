@@ -35,3 +35,10 @@ FZF_CTRL_T_OPTS="--preview 'batcat --color=always {}' --preview-window=right:80%
 # Ctrl + R searches in the command history and show the results
 # Ctrl + T searches for files in the current directory and subdirectories
 # Alt + C cd to any subdirectory
+
+alias gid='git add'
+alias gif='git diff'
+alias gifs='git diff --staged'
+alias gic='git commit'
+alias gis='git status'
+alias tailf='tail -f'
